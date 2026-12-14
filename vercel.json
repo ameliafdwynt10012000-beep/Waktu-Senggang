@@ -1,0 +1,58 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/website-preview/index.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/website-preview/index.html"
+    },
+    {
+      "source": "/style.css",
+      "destination": "/website-preview/style.css"
+    },
+    {
+      "source": "/script.js",
+      "destination": "/website-preview/script.js"
+    },
+    {
+      "source": "/about/",
+      "destination": "/website-preview/about/index.html"
+    },
+    {
+      "source": "/about/:path*",
+      "destination": "/website-preview/about/:path*"
+    },
+    {
+      "source": "/events/",
+      "destination": "/website-preview/events/index.html"
+    },
+    {
+      "source": "/events/:path*",
+      "destination": "/website-preview/events/:path*"
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/website-preview/gallery/index.html"
+    },
+    {
+      "source": "/gallery/:path*",
+      "destination": "/website-preview/gallery/:path*"
+    },
+    {
+      "source": "/journal/",
+      "destination": "/website-preview/journal/index.html"
+    },
+    {
+      "source": "/journal/:path*",
+      "destination": "/website-preview/journal/:path*"
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "/website-preview/assets/:path*"
+    }
+  ]
+}

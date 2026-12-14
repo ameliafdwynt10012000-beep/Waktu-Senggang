@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal, Waktu Senggang Situbondo</title>
+  <meta name="description" content="Catatan komunitas, cerita kelas kreatif, dan refleksi perempuan di Situbondo (konten contoh prototipe).">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="Waktu Senggang Situbondo Creative Class">
+        <img src="../../Logo/Logo%20wit%20type%20.svg" alt="Logo Waktu Senggang" class="brand-logo" width="48" height="48">
+        <span class="brand-name">Waktu Senggang</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../about/index.html" class="nav-link">About</a></li>
+          <li><a href="../index.html#activities" class="nav-link">Activities</a></li>
+          <li><a href="../events/index.html" class="nav-link">Events</a></li>
+          <li><a href="index.html" class="nav-link active">Journal</a></li>
+          <li><a href="../gallery/index.html" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="../index.html#join" class="btn-editorial-join header-cta">Join Our Community</a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <nav aria-label="Navigasi seluler">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="../about/index.html" class="mobile-nav-link">About</a></li>
+        <li><a href="../index.html#activities" class="mobile-nav-link">Activities</a></li>
+        <li><a href="../events/index.html" class="mobile-nav-link">Events</a></li>
+        <li><a href="index.html" class="mobile-nav-link">Journal</a></li>
+        <li><a href="../gallery/index.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="../index.html#join" class="btn-solid mobile-cta">Join Our Community</a>
+        <p class="mobile-tagline">Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-warm">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Journal</span>
+        </nav>
+        <span class="editorial-label">Majalah &amp; Catatan Komunitas</span>
+        <h1 class="page-hero-title">Waktu Senggang <em class="serif-italic">Journal.</em></h1>
+        <p class="page-hero-lead">
+          Esai pendek, catatan lokakarya, dan cerita seputar kreativitas dan keseharian. Semua artikel di halaman ini adalah konten contoh (demonstration content).
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <!-- Featured Article -->
+        <article class="journal-featured reveal">
+          <div class="journal-featured-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=80" alt="Buku catatan dan kopi di meja kayu">
+          </div>
+          <div class="journal-featured-body">
+            <div class="article-meta-line">
+              <span class="cat-label cat-wellness">Wellness</span>
+              <span>Sample Article &bull; 12 Januari 2025</span>
+            </div>
+            <h2 class="journal-featured-title">Finding Time for Yourself in the Middle of Everything</h2>
+            <p>
+              Jadwal harian sering habis untuk pekerjaan dan urusan rumah. Menyisihkan dua jam di akhir pekan untuk melukis atau berolahraga membantu kita pulang dengan kepala yang lebih ringan.
+            </p>
+            <a href="finding-time.html" class="btn-solid" style="align-self: flex-start;">Baca Artikel</a>
+          </div>
+        </article>
+
+        <!-- Category Filters -->
+        <div class="section-top-row">
+          <div>
+            <span class="editorial-label">Latest Stories (Sample)</span>
+            <h2 class="section-title">Cerita <em class="serif-italic">terbaru.</em></h2>
+          </div>
+          <p class="demo-tag-inline">Filter kategori dan tombol Load More di bawah aktif untuk demonstrasi.</p>
+        </div>
+
+        <div class="filter-bar" data-target=".journal-filterable" role="group" aria-label="Filter kategori artikel">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Stories</button>
+          <button type="button" class="filter-btn" data-filter="creativity" aria-pressed="false">Creativity</button>
+          <button type="button" class="filter-btn" data-filter="wellness" aria-pressed="false">Wellness</button>
+          <button type="button" class="filter-btn" data-filter="friendship" aria-pressed="false">Friendship</button>
+          <button type="button" class="filter-btn" data-filter="growth" aria-pressed="false">Personal Growth</button>
+        </div>
+
+        <div class="journal-grid">
+          <!-- Article 1 -->
+          <article class="article-card journal-filterable" data-category="creativity">
+            <div class="article-card-media">
+              <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=800&q=80" alt="Palet cat air dan kuas di atas kertas" loading="lazy">
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta-line">
+                <span class="cat-label cat-creativity">Creativity</span>
+                <span>19 Jan 2025 &bull; Sample</span>
+              </div>
+              <h3 class="article-card-title">Catatan Meja Cat Air: Mengenal Warna Tanpa Takut Salah</h3>
+              <p class="article-card-excerpt">Rekap contoh dari kelas melukis akhir pekan bersama peserta pemula di Situbondo.</p>
+              <a href="painting-workshop-recap.html" class="btn-text-arrow">Baca selengkapnya &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="article-card journal-filterable" data-category="growth">
+            <div class="article-card-media">
+              <img src="https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format&fit=crop&w=800&q=80" alt="Buku catatan terbuka dan pensil warna" loading="lazy">
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta-line">
+                <span class="cat-label cat-growth">Personal Growth</span>
+                <span>15 Jan 2025 &bull; Sample</span>
+              </div>
+              <h3 class="article-card-title">Why Women Need Creative Spaces</h3>
+              <p class="article-card-excerpt">Di ruang komunitas, kamu bisa mencoba hal baru dan belajar dari nol bersama teman sebangku.</p>
+              <a href="why-creative-spaces.html" class="btn-text-arrow">Baca selengkapnya &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="article-card journal-filterable" data-category="wellness">
+            <div class="article-card-media">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="Perempuan berlatih peregangan pagi" loading="lazy">
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta-line">
+                <span class="cat-label cat-wellness">Wellness</span>
+                <span>12 Jan 2025 &bull; Sample</span>
+              </div>
+              <h3 class="article-card-title">Finding Time for Yourself in the Middle of Everything</h3>
+              <p class="article-card-excerpt">Langkah kecil menyisihkan waktu di luar jadwal kerja dan urusan rumah tangga.</p>
+              <a href="finding-time.html" class="btn-text-arrow">Baca selengkapnya &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Article 4 (Loaded via Load More) -->
+          <article class="article-card journal-filterable is-hidden-batch is-hidden" data-category="friendship">
+            <div class="article-card-media">
+              <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80" alt="Perempuan mengobrol santai di meja makan" loading="lazy">
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta-line">
+                <span class="cat-label cat-friendship">Friendship</span>
+                <span>5 Jan 2025 &bull; Sample</span>
+              </div>
+              <h3 class="article-card-title">Learning New Things Together</h3>
+              <p class="article-card-excerpt">Memulai hobi baru terasa lebih akrab saat ada teman yang sama-sama belajar dari awal.</p>
+              <a href="why-creative-spaces.html" class="btn-text-arrow">Baca selengkapnya &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="load-more-wrap">
+          <button type="button" class="btn-outline-editorial" id="load-more-btn">Load More Stories</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="../../Logo/Logo%20wit%20type%20.svg" alt="Logo Waktu Senggang" class="footer-logo">
+          <div>
+            <p class="footer-title">Waktu Senggang</p>
+            <p class="footer-sub">Situbondo Creative Class</p>
+          </div>
+        </div>
+        <p class="footer-desc">Komunitas kreatif perempuan di Situbondo untuk berkarya, bergerak, terhubung, dan bertumbuh bersama.</p>
+        <p class="footer-motto">Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../events/index.html">Events</a></li>
+          <li><a href="index.html">Journal</a></li>
+          <li><a href="../gallery/index.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-contact">
+          <li><span>Instagram</span><a href="https://instagram.com/waktusenggang.stb" target="_blank" rel="noopener noreferrer">@waktusenggang.stb</a></li>
+          <li><span>Location</span><span>Situbondo, Indonesia</span></li>
+          <li><span>Tagline</span><span>Grow, Create, and Connect.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Waktu Senggang, Situbondo Creative Class. Visual Prototype.</p>
+      <p>Situbondo, Jawa Timur</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

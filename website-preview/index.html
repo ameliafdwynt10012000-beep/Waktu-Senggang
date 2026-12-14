@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waktu Senggang, Situbondo Creative Class</title>
+  <meta name="description" content="Komunitas kreatif perempuan di Situbondo. Ruang untuk melukis, bergerak, berteman, dan mencoba hal baru di sela kesibukan.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- =========================================================
+       A. NAVIGATION (Editorial Masthead)
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="Waktu Senggang Situbondo Creative Class">
+        <img
+          src="../Logo/Logo%20wit%20type%20.svg"
+          alt="Logo Waktu Senggang Situbondo Creative Class"
+          class="brand-logo"
+          width="48"
+          height="48"
+        >
+        <span class="brand-name">Waktu Senggang</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about/index.html" class="nav-link">About</a></li>
+          <li><a href="#activities" class="nav-link">Activities</a></li>
+          <li><a href="events/index.html" class="nav-link">Events</a></li>
+          <li><a href="journal/index.html" class="nav-link">Journal</a></li>
+          <li><a href="gallery/index.html" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#join" class="btn-editorial-join header-cta">Join Our Community</a>
+        <button
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <nav aria-label="Navigasi seluler">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="about/index.html" class="mobile-nav-link">About</a></li>
+        <li><a href="#activities" class="mobile-nav-link">Activities</a></li>
+        <li><a href="events/index.html" class="mobile-nav-link">Events</a></li>
+        <li><a href="journal/index.html" class="mobile-nav-link">Journal</a></li>
+        <li><a href="gallery/index.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="#join" class="btn-solid mobile-cta">Join Our Community</a>
+        <p class="mobile-tagline">Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+
+    <!-- =========================================================
+         B. HERO SECTION (Indie Zine Cover Spread)
+         ========================================================= -->
+    <section class="hero-section" id="home">
+      <div class="container hero-spread">
+        <div class="hero-text-col reveal">
+          <p class="hero-kicker">Situbondo Creative Class &bull; Grow, Create, and Connect</p>
+
+          <h1 class="hero-title">
+            Your time is worth <br>something <em class="serif-italic">beautiful.</em>
+          </h1>
+
+          <p class="hero-copy">
+            Di antara banyaknya kesibukan, selalu ada ruang untuk mencoba hal baru, berkarya, bergerak, dan bahagia bersama.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#activities" class="btn-solid">Explore Our Activities</a>
+            <a href="#about" class="btn-text-arrow">Get to Know Us &rarr;</a>
+          </div>
+
+          <aside class="hero-margin-note">
+            <img
+              src="../Logo/Logo%20wit%20type%20.svg"
+              alt="Logo asli Waktu Senggang dengan ilustrasi palet cat dan tulisan tangan"
+              class="hero-logo-seal"
+            >
+            <div class="hero-note-copy">
+              <span class="handwritten-tag">Untuk perempuan di Situbondo</span>
+              <p>Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-art-col reveal reveal-delay-1">
+          <!-- Tactile Paper Cutouts (from logo palette) -->
+          <div class="cutout cutout-clay" aria-hidden="true"></div>
+          <div class="cutout cutout-yellow" aria-hidden="true"></div>
+
+          <figure class="hero-frame-primary">
+            <img
+              src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=80"
+              alt="Perempuan melukis dengan cat air dan kuas di meja workshop"
+              loading="eager"
+            >
+            <figcaption class="frame-caption">
+              <span class="handwritten-caption">Kelas akhir pekan, Situbondo</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-frame-inset">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80"
+              alt="Perempuan tertawa dan mengobrol hangat setelah kelas"
+              loading="eager"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. ABOUT WAKTU SENGGANG (Editorial Spread)
+         ========================================================= -->
+    <section class="about-section section-pad" id="about">
+      <div class="container about-spread">
+        <div class="about-headline-col reveal">
+          <span class="editorial-label">Tentang Komunitas</span>
+          <h2 class="section-title">
+            A little time for yourself,<br>
+            a lot of room <em class="serif-italic">to grow.</em>
+          </h2>
+
+          <div class="about-prose">
+            <p>
+              <strong>Waktu Senggang</strong> mempertemukan perempuan di Situbondo dan sekitarnya yang ingin mengisi hari libur dengan kegiatan nyata di luar rutinitas kerja atau rumah.
+            </p>
+            <p>
+              Kamu bisa datang sendirian ke kelas melukis, mencoba mat pilates untuk pertama kali, atau sekadar duduk minum teh sambil merangkai bunga. Di meja workshop, semua orang belajar dari nol dan pulang membawa karya serta teman baru.
+            </p>
+          </div>
+
+          <ul class="about-pillars-inline" aria-label="Nilai komunitas">
+            <li><span class="swatch sw-terracotta"></span>Creativity</li>
+            <li><span class="swatch sw-olive"></span>Wellness</li>
+            <li><span class="swatch sw-purple"></span>Friendship</li>
+            <li><span class="swatch sw-blue"></span>Personal Growth</li>
+          </ul>
+        </div>
+
+        <div class="about-photo-col reveal reveal-delay-1">
+          <figure class="about-scrap-photo">
+            <img
+              src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80"
+              alt="Perempuan mengerjakan kerajinan tangan di ruang belajar bersama"
+              loading="lazy"
+            >
+            <figcaption class="scrap-note">
+              Datang dengan rasa ingin tahu, pulang dengan energi baru.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. FOUR ACTIVITY PILLARS (Interactive Magazine Catalog)
+         ========================================================= -->
+    <section class="pillars-section section-pad" id="activities">
+      <div class="container">
+        <div class="section-top-row reveal">
+          <div>
+            <span class="editorial-label">Empat Pilar Kegiatan</span>
+            <h2 class="section-title">Four ways we spend <em class="serif-italic">our free time.</em></h2>
+          </div>
+          <p class="section-aside">
+            Pilih salah satu pilar di bawah untuk melihat fokus kelas dan kegiatannya.
+          </p>
+        </div>
+
+        <div class="catalog-layout reveal">
+          <!-- Left: Interactive Editorial Index -->
+          <div class="catalog-index" role="tablist" aria-label="Pilar aktivitas Waktu Senggang">
+            <button
+              type="button"
+              class="catalog-item active"
+              data-pillar="create"
+              role="tab"
+              aria-selected="true"
+            >
+              <span class="catalog-accent ac-terracotta"></span>
+              <span class="catalog-name">Create</span>
+              <span class="catalog-short">Seni, melukis, merangkai bunga, kerajinan</span>
+            </button>
+
+            <button
+              type="button"
+              class="catalog-item"
+              data-pillar="move"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="catalog-accent ac-olive"></span>
+              <span class="catalog-name">Move</span>
+              <span class="catalog-short">Yoga, pilates, jalan pagi, aktivitas luar ruang</span>
+            </button>
+
+            <button
+              type="button"
+              class="catalog-item"
+              data-pillar="connect"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="catalog-accent ac-purple"></span>
+              <span class="catalog-name">Connect</span>
+              <span class="catalog-short">Gathering, piknik, temu sapa, kolaborasi</span>
+            </button>
+
+            <button
+              type="button"
+              class="catalog-item"
+              data-pillar="grow"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="catalog-accent ac-blue"></span>
+              <span class="catalog-name">Grow</span>
+              <span class="catalog-short">Belajar skill baru, sharing session, refleksi</span>
+            </button>
+          </div>
+
+          <!-- Right: Active Pillar Showcase -->
+          <div class="catalog-stage" id="catalog-stage">
+            <div class="stage-photo-wrap">
+              <img
+                id="stage-img"
+                src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=900&q=80"
+                alt="Workshop seni dan kerajinan tangan"
+              >
+              <span class="stage-badge bg-terracotta" id="stage-badge">Create</span>
+            </div>
+            <div class="stage-copy">
+              <h3 class="stage-title" id="stage-title">Create</h3>
+              <p class="stage-desc" id="stage-desc">
+                Dari kelas cat air, merangkai bunga segar, hingga membuat kerajinan tanah liat. Kami menyediakan alat dan bahan agar kamu bisa langsung bereksperimen dengan warna dan bentuk.
+              </p>
+              <div class="stage-examples" id="stage-examples">
+                <span>Watercolor Session</span>
+                <span>Flower Arranging</span>
+                <span>Clay &amp; Craft</span>
+              </div>
+              <a href="#events" class="btn-text-arrow">Lihat contoh agenda terkait &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. UPCOMING EVENTS (Agenda Board - Demo Content)
+         ========================================================= -->
+    <section class="events-section section-pad" id="events">
+      <div class="container">
+        <div class="section-top-row reveal">
+          <div>
+            <span class="editorial-label">Agenda Mendatang</span>
+            <h2 class="section-title">Upcoming <em class="serif-italic">gatherings.</em></h2>
+          </div>
+          <p class="demo-tag-inline">
+            Catatan: Jadwal di bawah ini adalah contoh konten (demonstration content) untuk prototipe. <a href="events/index.html" class="btn-text-arrow">Lihat semua agenda &rarr;</a>
+          </p>
+        </div>
+
+        <div class="agenda-list">
+          <!-- Sample Event 1 -->
+          <article class="agenda-row reveal">
+            <div class="agenda-date">
+              <span class="agenda-day">18</span>
+              <span class="agenda-month">Jan · Contoh</span>
+            </div>
+            <div class="agenda-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=80"
+                alt="Ilustrasi contoh kelas melukis cat air"
+                loading="lazy"
+              >
+            </div>
+            <div class="agenda-info">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-terracotta">Create</span>
+                <span class="loc-text">Situbondo Kota &bull; 09.30 WIB</span>
+              </div>
+              <h3 class="agenda-title">Sunday Slow Watercolor &amp; Botanical Journaling</h3>
+              <p class="agenda-summary">Melukis santai dengan cat air dan membuat kartu botani. Alat lukis sudah disiapkan panitia.</p>
+            </div>
+            <div class="agenda-action">
+              <button
+                type="button"
+                class="btn-link-detail event-details-btn"
+                data-title="Sunday Slow Watercolor & Botanical Journaling"
+                data-date="Sabtu, 18 Januari · 09.30 – 12.00 WIB"
+                data-location="Ruang Kreatif Situbondo Kota (Contoh Lokasi)"
+                data-category="Create"
+                data-desc="Ini adalah contoh acara untuk keperluan prototipe visual. Peserta akan mengenal teknik dasar cat air, memadukan warna lembut, dan membuat kartu ilustrasi botani sendiri."
+              >
+                View details &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Sample Event 2 -->
+          <article class="agenda-row reveal">
+            <div class="agenda-date">
+              <span class="agenda-day">26</span>
+              <span class="agenda-month">Jan · Contoh</span>
+            </div>
+            <div class="agenda-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80"
+                alt="Ilustrasi contoh kelas yoga pagi bersama"
+                loading="lazy"
+              >
+            </div>
+            <div class="agenda-info">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-olive">Move</span>
+                <span class="loc-text">Alun-Alun Situbondo &bull; 06.30 WIB</span>
+              </div>
+              <h3 class="agenda-title">Morning Gentle Yoga &amp; Healthy Picnic</h3>
+              <p class="agenda-summary">Sesi peregangan pagi ramah pemula di ruang terbuka, ditutup dengan sarapan buah bersama.</p>
+            </div>
+            <div class="agenda-action">
+              <button
+                type="button"
+                class="btn-link-detail event-details-btn"
+                data-title="Morning Gentle Yoga & Healthy Picnic"
+                data-date="Minggu, 26 Januari · 06.30 – 09.00 WIB"
+                data-location="Area Terbuka Hijau Situbondo (Contoh Lokasi)"
+                data-category="Move"
+                data-desc="Ini adalah contoh acara untuk keperluan prototipe visual. Aktivitas dimulai dengan sesi gentle yoga selama 45 menit, lalu dilanjutkan piknik santai untuk saling berkenalan."
+              >
+                View details &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Sample Event 3 -->
+          <article class="agenda-row reveal">
+            <div class="agenda-date">
+              <span class="agenda-day">08</span>
+              <span class="agenda-month">Feb · Contoh</span>
+            </div>
+            <div class="agenda-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=600&q=80"
+                alt="Ilustrasi contoh sesi kumpul santai dan tukar buku"
+                loading="lazy"
+              >
+            </div>
+            <div class="agenda-info">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-purple">Connect</span>
+                <span class="loc-text">Panji, Situbondo &bull; 15.30 WIB</span>
+              </div>
+              <h3 class="agenda-title">Afternoon Tea, Book Swap &amp; Sharing Circle</h3>
+              <p class="agenda-summary">Bawa satu buku favorit untuk bertukar bacaan dan mengobrol santai sore hari.</p>
+            </div>
+            <div class="agenda-action">
+              <button
+                type="button"
+                class="btn-link-detail event-details-btn"
+                data-title="Afternoon Tea, Book Swap & Sharing Circle"
+                data-date="Sabtu, 8 Februari · 15.30 – 17.30 WIB"
+                data-location="Kafe Lokal di Panji, Situbondo (Contoh Lokasi)"
+                data-category="Connect"
+                data-desc="Ini adalah contoh acara untuk keperluan prototipe visual. Sesi santai untuk berbagi cerita seputar keseharian, bertukar buku bacaan, dan membangun jejaring perempuan kreatif."
+              >
+                View details &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. OUR LITTLE MOMENTS / GALLERY (Scrapbook Contact Sheet)
+         ========================================================= -->
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="container">
+        <div class="section-top-row reveal">
+          <div>
+            <span class="editorial-label">Momen Kecil Kami</span>
+            <h2 class="section-title">Our little <em class="serif-italic">moments.</em></h2>
+          </div>
+          <p class="section-aside">
+            Foto prototipe sementara yang mudah diganti dengan dokumentasi resmi Waktu Senggang. <a href="gallery/index.html" class="btn-text-arrow">Buka galeri &rarr;</a>
+          </p>
+        </div>
+
+        <div class="scrapbook-grid">
+          <figure class="scrap-frame frame-a reveal" data-caption="Create: Melukis bersama di meja kayu">
+            <img
+              src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80"
+              alt="Aktivitas melukis dengan palet warna"
+              loading="lazy"
+            >
+            <figcaption>Create &bull; Palette Play</figcaption>
+          </figure>
+
+          <figure class="scrap-frame frame-b reveal reveal-delay-1" data-caption="Create: Merangkai bunga segar akhir pekan">
+            <img
+              src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=800&q=80"
+              alt="Merangkai bunga segar bersama"
+              loading="lazy"
+            >
+            <figcaption>Create &bull; Flower Class</figcaption>
+          </figure>
+
+          <figure class="scrap-frame frame-c reveal" data-caption="Move: Olahraga pagi dan peregangan bersama">
+            <img
+              src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80"
+              alt="Perempuan berolahraga bersama"
+              loading="lazy"
+            >
+            <figcaption>Move &bull; Morning Pilates</figcaption>
+          </figure>
+
+          <figure class="scrap-frame frame-d reveal reveal-delay-1" data-caption="Connect: Tawa dan obrolan setelah kelas">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80"
+              alt="Kebersamaan hangat antar anggota komunitas"
+              loading="lazy"
+            >
+            <figcaption>Connect &bull; Warm Circle</figcaption>
+          </figure>
+
+          <figure class="scrap-frame frame-e reveal" data-caption="Grow: Sesi belajar keterampilan baru">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+              alt="Diskusi dan belajar bersama"
+              loading="lazy"
+            >
+            <figcaption>Grow &bull; Sharing Session</figcaption>
+          </figure>
+
+          <figure class="scrap-frame frame-f reveal reveal-delay-1" data-caption="Create: Detail kerajinan tangan">
+            <img
+              src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80"
+              alt="Peralatan kerajinan tangan di atas meja"
+              loading="lazy"
+            >
+            <figcaption>Create &bull; Craft Table</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. COMMUNITY STORIES (Magazine Essay Column - Demo)
+         ========================================================= -->
+    <section class="stories-section section-pad" id="stories">
+      <div class="container">
+        <div class="section-top-row reveal">
+          <div>
+            <span class="editorial-label">Cerita Komunitas</span>
+            <h2 class="section-title">Journal &amp; <em class="serif-italic">community notes.</em></h2>
+          </div>
+          <p class="demo-tag-inline">
+            Artikel contoh (demonstration content) untuk menampilkan format editorial. <a href="journal/index.html" class="btn-text-arrow">Baca semua di Journal &rarr;</a>
+          </p>
+        </div>
+
+        <div class="stories-editorial">
+          <article class="story-lead reveal">
+            <figure class="story-lead-media">
+              <img
+                src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80"
+                alt="Buku catatan dan cangkir kopi di meja kayu"
+                loading="lazy"
+              >
+            </figure>
+            <div class="story-lead-body">
+              <span class="story-meta">Sample Essay &bull; 4 min read</span>
+              <h3>Finding Time for Yourself in the Middle of Everything</h3>
+              <p>
+                Jadwal harian sering habis untuk pekerjaan dan urusan rumah. Menyisihkan dua jam di akhir pekan untuk melukis atau berolahraga membantu kita pulang dengan kepala yang lebih ringan.
+              </p>
+            </div>
+          </article>
+
+          <div class="story-column">
+            <article class="story-entry reveal reveal-delay-1">
+              <span class="story-meta">Sample Note</span>
+              <h3>Why Women Need Creative Spaces</h3>
+              <p>Di ruang komunitas, kamu bisa mencoba cat air atau merangkai bunga tanpa takut hasilmu dinilai.</p>
+            </article>
+
+            <article class="story-entry reveal reveal-delay-2">
+              <span class="story-meta">Sample Note</span>
+              <h3>Learning New Things Together</h3>
+              <p>Memulai hobi baru terasa lebih akrab saat ada teman sebangku yang sama-sama belajar dari awal.</p>
+            </article>
+
+            <article class="story-entry reveal reveal-delay-3">
+              <span class="story-meta">Sample Note</span>
+              <h3>Small Activities, Meaningful Experiences</h3>
+              <p>Jalan pagi di alun-alun atau bertukar buku di sore hari sering memberi cerita yang bertahan lama.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. JOIN OUR COMMUNITY (Open Broadsheet Invitation)
+         ========================================================= -->
+    <section class="join-section section-pad" id="join">
+      <div class="container join-broadsheet reveal">
+        <div class="join-left">
+          <img
+            src="../Logo/Logo%20Icon.svg"
+            alt="Ikon palet warna Waktu Senggang"
+            class="join-palette-mark"
+          >
+          <span class="editorial-label">Terbuka untuk Perempuan di Situbondo</span>
+          <h2 class="join-title">There's always room <em class="serif-italic">for one more.</em></h2>
+        </div>
+
+        <div class="join-right">
+          <p class="join-copy">
+            Temukan teman baru, pengalaman baru, dan kesempatan untuk bertumbuh bersama.
+          </p>
+          <div class="join-actions">
+            <a
+              href="https://instagram.com/waktusenggang.stb"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-solid"
+            >
+              Join Waktu Senggang
+            </a>
+            <a
+              href="https://wa.me/6280000000000?text=Halo%20Waktu%20Senggang%20Situbondo%2C%20saya%20ingin%20tahu%20info%20kelas%20terdekat."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline-editorial"
+            >
+              WhatsApp (Placeholder)
+            </a>
+          </div>
+          <p class="join-caption">Pembaruan kelas mingguan dibagikan lewat Instagram <strong>@waktusenggang.stb</strong></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       I. FOOTER
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img
+            src="../Logo/Logo%20wit%20type%20.svg"
+            alt="Logo Waktu Senggang"
+            class="footer-logo"
+          >
+          <div>
+            <p class="footer-title">Waktu Senggang</p>
+            <p class="footer-sub">Situbondo Creative Class</p>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Komunitas kreatif perempuan di Situbondo untuk berkarya, bergerak, terhubung, dan bertumbuh bersama di sela kesibukan.
+        </p>
+        <p class="footer-motto">Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about/index.html">About</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="events/index.html">Events</a></li>
+          <li><a href="journal/index.html">Journal</a></li>
+          <li><a href="gallery/index.html">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-contact">
+          <li>
+            <span>Instagram</span>
+            <a href="https://instagram.com/waktusenggang.stb" target="_blank" rel="noopener noreferrer">@waktusenggang.stb</a>
+          </li>
+          <li>
+            <span>Location</span>
+            <span>Situbondo, Indonesia</span>
+          </li>
+          <li>
+            <span>Tagline</span>
+            <span>Grow, Create, and Connect.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Waktu Senggang, Situbondo Creative Class. Visual Prototype.</p>
+      <p>Situbondo, Jawa Timur</p>
+    </div>
+  </footer>
+
+  <!-- Event Details Modal -->
+  <div class="modal-backdrop" id="event-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail acara">&times;</button>
+      <span class="cat-label" id="modal-category">Create</span>
+      <h3 class="modal-title" id="modal-title">Event Title</h3>
+      <p class="modal-meta" id="modal-meta"></p>
+      <p class="modal-desc" id="modal-desc"></p>
+      <p class="modal-demo-note">Catatan: Data ini adalah contoh (demonstration content) untuk prototipe visual.</p>
+      <a href="#join" class="btn-solid" id="modal-join-btn">Gabung Komunitas</a>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div class="modal-backdrop" id="gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pratinjau foto galeri">
+    <div class="lightbox-box">
+      <button type="button" class="modal-close lightbox-close" id="lightbox-close" aria-label="Tutup pratinjau">&times;</button>
+      <img src="" alt="" id="lightbox-img">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

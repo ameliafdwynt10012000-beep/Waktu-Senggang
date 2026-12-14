@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events, Waktu Senggang Situbondo</title>
+  <meta name="description" content="Arsip jadwal acara dan kelas kreatif Waktu Senggang di Situbondo (konten contoh prototipe).">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="Waktu Senggang Situbondo Creative Class">
+        <img src="../../Logo/Logo%20wit%20type%20.svg" alt="Logo Waktu Senggang" class="brand-logo" width="48" height="48">
+        <span class="brand-name">Waktu Senggang</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../about/index.html" class="nav-link">About</a></li>
+          <li><a href="../index.html#activities" class="nav-link">Activities</a></li>
+          <li><a href="index.html" class="nav-link active">Events</a></li>
+          <li><a href="../journal/index.html" class="nav-link">Journal</a></li>
+          <li><a href="../gallery/index.html" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="../index.html#join" class="btn-editorial-join header-cta">Join Our Community</a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <nav aria-label="Navigasi seluler">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="../about/index.html" class="mobile-nav-link">About</a></li>
+        <li><a href="../index.html#activities" class="mobile-nav-link">Activities</a></li>
+        <li><a href="index.html" class="mobile-nav-link">Events</a></li>
+        <li><a href="../journal/index.html" class="mobile-nav-link">Journal</a></li>
+        <li><a href="../gallery/index.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="../index.html#join" class="btn-solid mobile-cta">Join Our Community</a>
+        <p class="mobile-tagline">Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-warm">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Events</span>
+        </nav>
+        <span class="editorial-label">Arsip Acara &amp; Kelas</span>
+        <h1 class="page-hero-title">Community <em class="serif-italic">events &amp; classes.</em></h1>
+        <p class="page-hero-lead">
+          Daftar kegiatan mendatang dan arsip kelas sebelumnya. Semua jadwal di halaman ini berstatus konten contoh (demonstration content) untuk prototipe.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <!-- Category Filters -->
+        <div class="filter-bar" data-target=".event-filterable" role="group" aria-label="Filter kategori acara">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Events</button>
+          <button type="button" class="filter-btn" data-filter="create" aria-pressed="false">Create</button>
+          <button type="button" class="filter-btn" data-filter="move" aria-pressed="false">Move</button>
+          <button type="button" class="filter-btn" data-filter="connect" aria-pressed="false">Connect</button>
+          <button type="button" class="filter-btn" data-filter="grow" aria-pressed="false">Grow</button>
+        </div>
+
+        <!-- Upcoming Events -->
+        <div class="section-top-row">
+          <div>
+            <span class="editorial-label">Upcoming Events (Sample)</span>
+            <h2 class="section-title">Agenda <em class="serif-italic">mendatang.</em></h2>
+          </div>
+          <p class="demo-tag-inline">Konten contoh untuk simulasi jadwal acara mendatang.</p>
+        </div>
+
+        <div class="events-archive-grid" style="margin-bottom: 4.5rem;">
+          <article class="event-archive-card event-filterable" data-category="create">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Contoh workshop melukis cat air" loading="lazy">
+            <div class="event-archive-body">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-create">Create</span>
+                <span class="loc-text">Sample Event</span>
+              </div>
+              <h3 class="event-archive-title">Sunday Slow Watercolor &amp; Botanical Journaling</h3>
+              <p class="event-archive-meta">Sabtu, 18 Januari &bull; 09.30 WIB &bull; Situbondo Kota</p>
+              <p>Melukis cat air santai untuk pemula sambil membuat kartu ilustrasi botani. Alat disediakan panitia.</p>
+              <div class="event-archive-actions">
+                <a href="painting-session.html" class="btn-solid">Detail Acara</a>
+                <a href="../gallery/painting-session.html" class="btn-text-arrow">Lihat Album Terkait &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-archive-card event-filterable" data-category="connect">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" alt="Contoh sesi tukar buku dan minum teh" loading="lazy">
+            <div class="event-archive-body">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-connect">Connect</span>
+                <span class="loc-text">Sample Event</span>
+              </div>
+              <h3 class="event-archive-title">Afternoon Tea, Book Swap &amp; Sharing Circle</h3>
+              <p class="event-archive-meta">Sabtu, 8 Februari &bull; 15.30 WIB &bull; Panji, Situbondo</p>
+              <p>Bawa satu buku favorit untuk bertukar bacaan dan mengobrol santai sore hari bersama teman baru.</p>
+              <div class="event-archive-actions">
+                <a href="painting-session.html" class="btn-outline-editorial">Contoh Format Detail</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Past Events -->
+        <div class="section-top-row">
+          <div>
+            <span class="editorial-label">Past Events Archive (Sample)</span>
+            <h2 class="section-title">Arsip <em class="serif-italic">kelas sebelumnya.</em></h2>
+          </div>
+          <p class="demo-tag-inline">Contoh arsip acara terdahulu yang terhubung ke album galeri.</p>
+        </div>
+
+        <div class="events-archive-grid">
+          <article class="event-archive-card event-filterable" data-category="move">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="Contoh sesi morning pilates dan yoga" loading="lazy">
+            <div class="event-archive-body">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-move">Move</span>
+                <span class="loc-text">Past Sample</span>
+              </div>
+              <h3 class="event-archive-title">Morning Gentle Yoga &amp; Mat Pilates</h3>
+              <p class="event-archive-meta">Minggu, 26 Januari &bull; 06.30 WIB &bull; Alun-Alun Situbondo</p>
+              <p>Sesi peregangan pagi dan latihan pernapasan ringan di ruang terbuka, ditutup sarapan buah bersama.</p>
+              <div class="event-archive-actions">
+                <a href="pilates-session.html" class="btn-solid">Detail Acara</a>
+                <a href="../gallery/pilates-session.html" class="btn-text-arrow">Lihat Album Galeri &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-archive-card event-filterable" data-category="grow">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80" alt="Contoh kelas menulis jurnal reflektif" loading="lazy">
+            <div class="event-archive-body">
+              <div class="agenda-tags-row">
+                <span class="cat-label cat-grow">Grow</span>
+                <span class="loc-text">Past Sample</span>
+              </div>
+              <h3 class="event-archive-title">Slow Sunday Journaling &amp; Goal Setting</h3>
+              <p class="event-archive-meta">Sabtu, 12 Januari &bull; 10.00 WIB &bull; Situbondo Kota</p>
+              <p>Sesi menulis catatan pribadi dan menyusun rencana kecil bulanan dengan suasana tenang.</p>
+              <div class="event-archive-actions">
+                <a href="../journal/finding-time.html" class="btn-text-arrow">Baca Artikel Terkait &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="../../Logo/Logo%20wit%20type%20.svg" alt="Logo Waktu Senggang" class="footer-logo">
+          <div>
+            <p class="footer-title">Waktu Senggang</p>
+            <p class="footer-sub">Situbondo Creative Class</p>
+          </div>
+        </div>
+        <p class="footer-desc">Komunitas kreatif perempuan di Situbondo untuk berkarya, bergerak, terhubung, dan bertumbuh bersama.</p>
+        <p class="footer-motto">Di tengah kesibukan, selalu ada waktu untuk dirimu sendiri.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="index.html">Events</a></li>
+          <li><a href="../journal/index.html">Journal</a></li>
+          <li><a href="../gallery/index.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-contact">
+          <li><span>Instagram</span><a href="https://instagram.com/waktusenggang.stb" target="_blank" rel="noopener noreferrer">@waktusenggang.stb</a></li>
+          <li><span>Location</span><span>Situbondo, Indonesia</span></li>
+          <li><span>Tagline</span><span>Grow, Create, and Connect.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Waktu Senggang, Situbondo Creative Class. Visual Prototype.</p>
+      <p>Situbondo, Jawa Timur</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
